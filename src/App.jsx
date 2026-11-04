@@ -11,6 +11,7 @@ import "./styles/sections.css";
 import "./styles/contact.css";
 import "./styles/footer.css";
 import portfolioAnimation from "./components/Ani";
+import CursorFollower from "./components/cursor-follow";
 
 const GITHUB = "https://github.com/Ishika-bit16";
 const LINKEDIN = "https://www.linkedin.com/in/ishika-sogra-355318325";
@@ -25,21 +26,21 @@ const navLinks = [
 ];
 
 const skills = [
-  "C++",  "JavaScript", "Python", "HTML/CSS",  "Node.js","Git", "Git hub",
-  "Figma", "SQL", "REST APIs", "Problem Solving", "React","TypeScript", 
+  "C++",  "JavaScript", "Python", "HTML/CSS",  "React","Git", "Git hub",
+  "Figma", "SQL","Assets Design", "Problem Solving","TypeScript", 
 ];
 
 const projects = [
   { title: "Portfolio Website", desc: "A responsive personal portfolio with smooth animations and dark aesthetic.", tech: ["React", "CSS", "Figma"] },
-  { title: "Spendwise", desc: "Interactive analytics dashboard with real-time chart updates.", tech: ["JavaScript", "D3.js", "SQL"] },
-  { title: "Roadmap Analyzer", desc: "Real-time messaging app with authentication and rooms.", tech: ["Node.js", "Socket.io", "React"] },
+  { title: "Sprout", desc: "Interactive monthly budget tracker with data visualization.", tech: ["JavaScript", "React", "SQL"] },
+  { title: "Quadshot", desc: "Photobooth application with real-time image processing.", tech: ["Node.js", " JSX", "React"] },
   { title: "Fake News Detector", desc: "Image classification model using CNNs with a clean web interface.", tech: ["Python", "TensorFlow", "Flask"] },
 ];
 
 const stats = [
-  { label: "Projects Built", val: "", color: "#F5C842" },
-  { label: "Technologies", val: "", color: "#7EC8A0" },
-  { label: "GitHub Repos", val: "", color: "#B8A9E8" },
+  { label: "Projects Built", val: "4+", color: "#F5C842" },
+  { label: "Technologies", val: "6+", color: "#7EC8A0" },
+  { label: "GitHub Repos", val: "ongoing", color: "#B8A9E8" },
   { label: "Coffees ☕", val: "∞", color: "#F7A825" },
 ];
 
@@ -116,6 +117,7 @@ export default function App() {
 
   return (
     <div className="app">
+      <CursorFollower />
       <Doodles />
 
       {/* ── TOP NAV ── */}
@@ -343,15 +345,11 @@ export default function App() {
           </Reveal>
         </div>
       </section>
-      {/* ── AUDIO── */}
-      <audio id="background-audio" loop autoPlay visibility="hidden" volume="0.01" >
-        <source src="src\assets\tunes\Daydreams-chosic.com_.mp3" type="audio/mpeg" />
-       
-      </audio>
+      
 
       {/* ── FOOTER ── */}
       <footer className="footer">
-        <span className="footer__copy">© 2025 Ishika Sogra — crafted with 🌻</span>
+        <span className="footer__copy">&copy; 2025 Ishika Sogra — crafted with 🌻</span>
       </footer>
     </div>
   );
