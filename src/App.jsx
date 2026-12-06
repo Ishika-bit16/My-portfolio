@@ -1,4 +1,5 @@
 import { useCallback, useEffect, useState } from "react";
+import { SpeedInsights } from "@vercel/speed-insights/react";
 import AboutLevel from "./components/AboutLevel";
 import ContactLevel from "./components/ContactLevel";
 import ContactModal from "./components/ContactModal";
@@ -87,6 +88,7 @@ export default function App() {
         onClickSfx={onClickSfx}
         onCoinSfx={onCoinSfx}
       />
+      <SpeedInsights />
     </div>
   );
 }
